@@ -1,0 +1,20 @@
+{
+ "name": "Rohith Kumar S S",
+ "short_name": "Rohith Kumar",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#f5f8f7",
+ "theme_color": "#0b7a75",
+ "icons": [
+  {
+   "src": "/favicon.png",
+   "sizes": "96x96",
+   "type": "image/png"
+  },
+  {
+   "src": "/touch.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}

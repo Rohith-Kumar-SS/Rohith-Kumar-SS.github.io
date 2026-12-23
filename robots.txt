@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rohith-kumar-ss.github.io/sitemap.xml
